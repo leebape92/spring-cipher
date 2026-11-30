@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-cipher
+  profiles:
+    active: local
+  datasource:
+    url: jdbc:mysql://localhost:3306/test?serverTimezone=UTC
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    # 민감한 비밀번호는 Jasypt로 암호화하여 ENC()로 감싸줍니다.
+    password: ENC(rMQVXJqYrEr0mqnYbT4K8w==)

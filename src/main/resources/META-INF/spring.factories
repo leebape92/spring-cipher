@@ -1,0 +1,2 @@
+# SpringCipherApplication 에서 셋팅
+#org.springframework.boot.env.EnvironmentPostProcessor=com.example.demo.config.EnvironmentPostProcessorCustom
